@@ -22,7 +22,9 @@
 |                                                                                                                               |
 |                                                                                                                                |
 |                                                                                        |
-| 7         | **Adicionar um Computador:** Adicione um computador à área de trabalho do Packet Tracer.                                                                     |
+| 7         | **Adicionar um Computador:** Adicione um computador à área de trabalho do Packet Tracer.                                                                     |Na barra de ferramentas inferior do Packet Tracer, encontre a seção de "End Devices" (Dispositivos Finais).
+
+Clique no ícone do computador e arraste-o para a área de trabalho.
 | 
    - Conecte um computador a esta interface e atribua um IP estático ao computador.
 
