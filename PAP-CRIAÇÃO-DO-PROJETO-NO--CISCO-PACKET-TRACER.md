@@ -33,9 +33,9 @@ Na barra de ferramentas inferior, encontre a seção de "Connections" (Conexões
 
 Selecione o cabo apropriado (geralmente o "Copper Straight-Through" para conexões diretas).
 
-Clique na porta FastEthernet do computador.
+Clique no pc e na aba selecione  porta FastEthernet do computador.
 
-Em seguida, clique na porta GigabitEthernet0/0 do roteador.
+Em seguida, clique no roteador e na aba selecione a  porta GigabitEthernet0/0 do roteador.
 ..............
 5. **Configurar a Interface 1 do Roteador**
    - Configure a interface 1 do roteador para a rede 172.16.0.0/23.
