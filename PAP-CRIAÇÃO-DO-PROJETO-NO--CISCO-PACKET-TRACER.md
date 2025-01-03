@@ -166,7 +166,8 @@ Clique no ícone do Server-PT e arraste-o para a área de trabalho.
 
 Conectar o Servidor Web ao Roteador:
 
-Use um cabo direto para conectar a porta FastEthernet do servidor Web à porta GigabitEthernet0/1 do roteador.
+Use um cabo direto (Cabo de Par Trançado com Conectores RJ-45 (Copper Straight-Through))
+para conectar a porta FastEthernet do servidor Web à porta GigabitEthernet0/1 do roteador.
 
 Configurar o Servidor Web:
 
