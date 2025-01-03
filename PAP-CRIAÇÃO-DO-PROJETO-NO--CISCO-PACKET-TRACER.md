@@ -36,14 +36,125 @@ Selecione o cabo apropriado (geralmente o "Copper Straight-Through" para conexõ
 Clique no pc e na aba selecione  porta FastEthernet do computador.
 
 Em seguida, clique no roteador e na aba selecione a  porta GigabitEthernet0/0 do roteador.
+....
+Clique duas vezes no computador para abrir as configurações.
+
+Vá para a aba "Desktop".
+
+Selecione "IP Configuration".
+
+Configura os seguintes parâmetros em IPv4:
+
+IP Address: Digite 10.0.0.2
+
+Subnet Mask: Digite 255.0.0.0
+
+Default Gateway: Digite 10.0.0.1
+....
+Testar a Conectividade com um Ping
+No Computador:
+
+Clique duas vezes no computador para abrir as configurações.
+
+Vá para a aba "Desktop".
+
+Selecione "Command Prompt".
+
+Digite o comando abaixo para pingar o roteador e verificar a conectividade:
+
+ping 10.0.0.1
+**_RETORNO_**
+Cisco Packet Tracer PC Command Line 1.0
+C:\>ping 10.0.0.1
+
+Pinging 10.0.0.1 with 32 bytes of data:
+
+Reply from 10.0.0.1: bytes=32 time=13ms TTL=255
+Reply from 10.0.0.1: bytes=32 time<1ms TTL=255
+Reply from 10.0.0.1: bytes=32 time<1ms TTL=255
+Reply from 10.0.0.1: bytes=32 time<1ms TTL=255
+
+Ping statistics for 10.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 13ms, Average = 3ms
+
+C:\>
+C:\>
+C:\>
+O teste de ping bem sucedido mostra que o computador esta se comunicando corretamente com o roteador
+e podemos prosseguir.
 ..............
 5. **Configurar a Interface 1 do Roteador**
    - Configure a interface 1 do roteador para a rede 172.16.0.0/23.
+-Clique duas vezes no roteador para abrir as configurações.
 
+Vá para a aba "Config" na parte superior da janela de configurações do roteador.
+
+Selecione "GigabitEthernet0/1" no painel à esquerda.
+
+Na seção "Port Status": Certifique-se de que a opção "On" está selecionada para ativar a interface.
+
+Na seção "IP Configuration":
+
+IP Address: Digite 172.16.0.1
+
+Subnet Mask: Digite 255.255.254.0
+
+Ring Limit: 10 (deixe o valor como está)
+-
+Vá para a aba "CLI".
 6. **Adicionar um Servidor DHCP**
    - Adicione um servidor DHCP à rede interna.
    - Configure o escopo de IPs no servidor DHCP para distribuir IPs dinamicamente na rede 172.16.0.0/23.
+Adicionar um Servidor:
 
+Na barra de ferramentas inferior do Packet Tracer, encontre a seção de "End Devices" (Dispositivos Finais).
+
+Clique no ícone do servidor e arraste-o para a área de trabalho.
+Use um cabo direto (geralmente o "Copper Straight-Through")
+Conecte a porta FastEthernet do servidor à porta GigabitEthernet0/1 do roteador.
+
+**Configurar o Servidor DHCP:**
+
+Clique duas vezes no servidor para abrir as configurações.
+
+Vá para a aba "Config".
+
+Selecione "DHCP" no painel à esquerda.
+
+
+**Configurar os Parâmetros DHCP:**
+
+Pool Name: Pool1
+
+Default Gateway: 172.16.0.1
+
+DNS Server: 0.0.0.0
+
+Start IP Address: 172.16.0.10
+
+Subnet Mask: 255.255.254.0
+
+Maximum Number of Users: 100
+
+### # _Pool Name: Digite Pool1_
+
+### # _Default Gateway: Digite 172.16.0.1_
+
+### # _DNS Server: Deixe em branco (ou configure conforme necessário)_
+
+### # _Start IP Address: Digite 172.16.0.2 ..........**`ERRO`**_
+
+### # _Subnet Mask: Digite 255.255.254.0_
+
+### # _Maximum Number of Users: Defina conforme necessário (por exemplo, 100)_
+
+### # _Ativar o Serviço DHCP:_
+
+### # _Certifique-se de que a opção "On" está selecionada para ativar o serviço DHCP._
+
+.........................
 7. **Adicionar um Servidor Web**
    - Adicione um servidor Web à rede.
    - Configure a página de teste do IFPR câmpus Pinhais ("hello world").
