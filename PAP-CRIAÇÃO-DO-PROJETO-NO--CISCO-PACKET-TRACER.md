@@ -27,7 +27,16 @@
 Clique no ícone do computador e arraste-o para a área de trabalho.
 | 
    - Conecte um computador a esta interface e atribua um IP estático ao computador.
+Conectar o Computador:
 
+Na barra de ferramentas inferior, encontre a seção de "Connections" (Conexões).
+
+Selecione o cabo apropriado (geralmente o "Copper Straight-Through" para conexões diretas).
+
+Clique na porta FastEthernet do computador.
+
+Em seguida, clique na porta GigabitEthernet0/0 do roteador.
+..............
 5. **Configurar a Interface 1 do Roteador**
    - Configure a interface 1 do roteador para a rede 172.16.0.0/23.
 
