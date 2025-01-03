@@ -1,0 +1,40 @@
+1. **Abra o Packet Tracer**
+   - Inicie o Packet Tracer no seu computador.
+
+2. **Criar um Novo Projeto**
+   - Clique em "File" (Arquivo) no menu superior.
+   - Selecione "New" (Novo) para começar um novo projeto.
+
+3. **Adicionar um Roteador**
+   - Na parte inferior da interface, encontre a seção de dispositivos de rede.
+   - Clique no ícone do roteador e arraste-o para a área de trabalho.
+
+4. **Configurar a Interface 0 do Roteador**
+   - Clique duas vezes no roteador para abrir as configurações.
+   - Vá para a aba "Config" ou "CLI" e configure a interface 0 para a rede 10.0.0.0/8.
+   - Conecte um computador a esta interface e atribua um IP estático ao computador.
+
+5. **Configurar a Interface 1 do Roteador**
+   - Configure a interface 1 do roteador para a rede 172.16.0.0/23.
+
+6. **Adicionar um Servidor DHCP**
+   - Adicione um servidor DHCP à rede interna.
+   - Configure o escopo de IPs no servidor DHCP para distribuir IPs dinamicamente na rede 172.16.0.0/23.
+
+7. **Adicionar um Servidor Web**
+   - Adicione um servidor Web à rede.
+   - Configure a página de teste do IFPR câmpus Pinhais ("hello world").
+
+8. **Adicionar um Servidor DNS**
+   - Adicione um servidor DNS à rede.
+   - Configure o servidor DNS para resolver o nome www.pinhais.ifpr.edu.br para o servidor Web.
+
+9. **Adicionar Computadores**
+   - Adicione dois computadores em cada sala planejada.
+   - Conecte os computadores à rede interna usando switches e cabos apropriados.
+
+10. **Conectar Dispositivos**
+    - Conecte todos os dispositivos necessários, como switches e cabos, para formar a topologia desejada.
+
+11. **Testar a Rede**
+    - Teste a conectividade e funcionalidade da rede configurada para garantir que está tudo funcionando corretamente.
