@@ -11,7 +11,19 @@
 
 4. **Configurar a Interface 0 do Roteador**
    - Clique duas vezes no roteador para abrir as configurações.
-   - Vá para a aba "Config" ou "CLI" e configure a interface 0 para a rede 10.0.0.0/8.
+   - Vá para a aba "Config" ou "CLI" e configure a interface 0 para a rede 10.0.0.0/8
+| **Passo** | **Descrição**                                                                                                                                               |
+|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1           | **Selecione "GigabitEthernet0/0"** no painel à esquerda.                                                                                         |
+| 2            | **Na seção "Port Status":** Certifique-se de que a opção "On" está selecionada para ativar a interface.                                                                      |
+| 3              | **Na seção "IP Configuration":**                                                                                               |
+| 4               | - **IP Address:** Digite `10.0.0.1`                                                 |
+| 5               | - **Subnet Mask:** Digite `255.0.0.0`                                                                                                                    |6         | Após configurar, você pode fechar a aba de configurações do roteador. 
+|                                                                                                                               |
+|                                                                                                                                |
+|                                                                                        |
+| 7         | **Adicionar um Computador:** Adicione um computador à área de trabalho do Packet Tracer.                                                                     |
+| 
    - Conecte um computador a esta interface e atribua um IP estático ao computador.
 
 5. **Configurar a Interface 1 do Roteador**
