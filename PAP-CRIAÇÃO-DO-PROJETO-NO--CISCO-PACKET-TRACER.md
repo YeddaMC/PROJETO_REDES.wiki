@@ -158,6 +158,36 @@ Maximum Number of Users: 100
 7. **Adicionar um Servidor Web**
    - Adicione um servidor Web à rede.
    - Configure a página de teste do IFPR câmpus Pinhais ("hello world").
+Adicionar o Servidor Web:
+
+Na barra de ferramentas inferior do Packet Tracer, encontre a seção "End Devices".
+
+Clique no ícone do Server-PT e arraste-o para a área de trabalho.
+
+Conectar o Servidor Web ao Roteador:
+
+Use um cabo direto para conectar a porta FastEthernet do servidor Web à porta GigabitEthernet0/1 do roteador.
+
+Configurar o Servidor Web:
+
+Clique duas vezes no servidor Web para abrir as configurações.
+
+Vá para a aba "Config".
+
+Selecione "FastEthernet0".
+
+Configure os seguintes parâmetros:
+
+IP Address: 172.16.0.20
+
+Subnet Mask: 255.255.254.0
+
+Vá para a aba "Services".
+
+Selecione "HTTP" no painel à esquerda.
+
+Ative o serviço HTTP e adicione a página de teste "hello world" do IFPR câmpus Pinhais.
+
 
 8. **Adicionar um Servidor DNS**
    - Adicione um servidor DNS à rede.
