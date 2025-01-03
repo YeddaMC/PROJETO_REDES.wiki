@@ -3,7 +3,7 @@
 ## Autores
 - Mary (....@ifpr.edu.br)
 - Yedda (........@ifpr.edu.br)
-= Katia (..........)
+- Katia (..........)
 ## Resumo
 Este projeto visa a implementação de uma rede de campus utilizando o simulador Packet Tracer. Configuramos um roteador, servidores DHCP, Web e DNS, além de computadores para cada sala. A rede foi testada e demonstrou funcionalidade completa, atendendo aos requisitos propostos.
 
