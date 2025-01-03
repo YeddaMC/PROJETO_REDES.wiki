@@ -168,10 +168,33 @@ Conectar o Servidor Web ao Roteador:
 
 Use um cabo direto (Cabo de Par Trançado com Conectores RJ-45 (Copper Straight-Through))
 para conectar a porta FastEthernet do servidor Web à porta GigabitEthernet0/1 do roteador.
+_Passo a Passo: Adicionar Módulos de Interface no Roteador
+Clique duas vezes no roteador para abrir as configurações.
 
+Vá para a aba "Physical":
+
+Selecione a aba "Physical" no topo da janela de configurações do roteador.
+
+Aqui, você verá uma imagem física do roteador e as portas/interfaces disponíveis.
+
+Desligar o Roteador (Se necessário):
+
+Algumas ações requerem que o roteador esteja desligado.
+
+Clique no botão de "Power" (alimentação) para desligar o roteador.
+
+Adicionar Módulos de Interface:
+
+Veja se há slots vazios nos quais você pode adicionar módulos.
+
+Selecione um módulo apropriado para adicionar interfaces Ethernet (HWIC-4ESW).
+
+Arraste o módulo selecionado para o slot vazio no roteador.
+
+Após adicionar o módulo, ligue o roteador novamente clicando no botão de "Power"._
 Configurar o Servidor Web:
 
-Clique duas vezes no servidor Web para abrir as configurações.
+**Clique duas vezes no servidor Web para abrir as configurações.**
 
 Vá para a aba "Config".
 
