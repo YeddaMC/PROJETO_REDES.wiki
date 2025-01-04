@@ -47,8 +47,28 @@ Arraste o ícone do PC até a área de trabalho e solte-o onde deseja colocá-lo
 Escolher o Cabo:
 Na barra de ferramentas, localize a opção de "Cabo".
 Selecione o tipo de cabo (Straight-Through Cable).
-Conectar 
+## Conectar 
 Clique no PC que você adicionou.
 Selecione a interface "FastEthernet0".
 Após conectar ao PC, clique no roteador.
 Escolha a interface g0/1 para conectar.
+
+
+ ## Configurar o Computador
+Acessar a CLI do Computador
+Clique no PC:
+
+Selecione o PC que você adicionou na área de trabalho.
+Na janela do PC, clique na aba "Desktop".
+Selecionar "Command Prompt":
+Clique em "Command Prompt" para abrir a linha de comando.
+## Configurar o Endereço IP
+Definir o Endereço IP:
+Digite o seguinte comando e pressione Enter:
+
+
+
+
+
+
+
