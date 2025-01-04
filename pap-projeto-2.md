@@ -46,7 +46,7 @@ Arraste o ícone do PC até a área de trabalho e solte-o onde deseja colocá-lo
 ** Conectar o Computador ao Roteador**
 Escolher o Cabo:
 Na barra de ferramentas, localize a opção de "Cabo".
-Selecione o tipo de cabo "Cabo Ethernet" (geralmente representado por um cabo azul).
+Selecione o tipo de cabo (Straight-Through Cable).
 Conectar 
 Clique no PC que você adicionou.
 Selecione a interface "FastEthernet0".
