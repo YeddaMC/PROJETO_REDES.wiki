@@ -1,11 +1,13 @@
-Registro do Passo 1: Adicionar um Roteador
+# # DOCUMENTAÇÃO DA EXECUÇÃO DO PROJETO: 
+## Adicionar um Roteador
 Abrir o Packet Tracer.
 Selecionar a Categoria "Routers".
 Escolher o Roteador:
 Modelo usado:  Router 1941.
 Arrastar o Roteador para a Área de Trabalho.
 Posicionar o Roteador na Tela.
-Configurar roteador
+
+## Configurar roteador
 Clique sobre a imagem e escolha a aba CLI
 digite os comandos e apos tecle enter
 Router>enable
@@ -33,3 +35,20 @@ Router#
 
 IMAGEM DA ABA CLI
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/96c923f8-7617-4958-af51-a53897c40dfc" />
+
+## Adicionar um Computador
+
+No simulador, localize a seção de "End Devices" (Dispositivos Finais).
+
+Clique no ícone do PC para selecioná-lo.
+
+Arraste o ícone do PC até a área de trabalho e solte-o onde deseja colocá-lo.
+** Conectar o Computador ao Roteador**
+Escolher o Cabo:
+Na barra de ferramentas, localize a opção de "Cabo".
+Selecione o tipo de cabo "Cabo Ethernet" (geralmente representado por um cabo azul).
+Conectar 
+Clique no PC que você adicionou.
+Selecione a interface "FastEthernet0".
+Após conectar ao PC, clique no roteador.
+Escolha a interface g0/1 para conectar.
