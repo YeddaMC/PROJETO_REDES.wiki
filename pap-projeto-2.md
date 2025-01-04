@@ -2,11 +2,12 @@ Registro do Passo 1: Adicionar um Roteador
 Abrir o Packet Tracer.
 Selecionar a Categoria "Routers".
 Escolher o Roteador:
-Modelos recomendados: Router 2911 ou Router 1941.
+Modelo usado:  Router 1941.
 Arrastar o Roteador para a Área de Trabalho.
 Posicionar o Roteador na Tela.
-
-<img width="468" alt="image" src="https://github.com/user-attachments/assets/96c923f8-7617-4958-af51-a53897c40dfc" />
+Configurar roteador
+Clique sobre a imagem e escolha a aba CLI
+digite os comandos e apos tecle enter
 Router>enable
 Router#configure terminal
 Enter configuration commands, one per line.  End with CNTL/Z.
@@ -29,3 +30,6 @@ GigabitEthernet0/0     10.0.0.1        YES manual up                    down
 GigabitEthernet0/1     172.16.0.1      YES manual up                    down 
 Vlan1                  unassigned      YES unset  administratively down down
 Router#
+
+IMAGEM DA ABA CLI
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/96c923f8-7617-4958-af51-a53897c40dfc" />
