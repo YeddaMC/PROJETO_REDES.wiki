@@ -71,7 +71,64 @@ IP Address: 172.16.0.2
 Subnet Mask: 255.255.255.0
 Default Gateway: 172.16.0.1
 INALID IPADDRESS
+????????????
+config roteador
+Would you like to enter basic management setup? [yes/no]: yes
+Configuring global parameters:
+
+  _**# Enter host name [Router]: KMY**_
+
+  The enable secret is a password used to protect access to
+  privileged EXEC and configuration modes. This password, after
+  entered, becomes encrypted in the configuration.
+  _**# Enter enable secret: 123**_
+
+  The enable password is used when you do not specify an
+  enable secret password, with some older software versions, and
+  some boot images.
+  Enter enable password: 123
+% Please choose a password that is different from the enable secret
+  _**# Enter enable password: 321**_
+
+  The virtual terminal password is used to protect
+  access to the router over a network interface.
+  Enter virtual terminal password: 111
+_**# Configure SNMP Network Management? [no]:no**_
+
+Current interface summary
+
+Interface              IP-Address      OK? Method Status                Protocol
+
+GigabitEthernet0/0     unassigned      YES manual administratively down down
+
+GigabitEthernet0/1     unassigned      YES manual administratively down down
+
+Vlan1                  unassigned      YES manual administratively down down
+
+Enter interface name used to connect to the
+management network from the above interface summary: Enter interface name used to connect to the management network from the above interface summary: g0/1
+Invalid interface
+Enter interface name used to connect to the
+management network from the above interface summary: Configuring interface GigabitEthernet0/1:
+Invalid interface
+Enter interface name used to connect to the
+management network from the above interface summary:   Use the 172.16.0.1 255.255.254.0 network? [yes]: yes
+Invalid interface
+Enter interface name used to connect to the
+management network from the above interface summary: Enter interface name used to connect to the management network from the above interface summary: g0/1
+Invalid interface
+Enter interface name used to connect to the
+management network from the above interface summary: Configuring interface GigabitEthernet0/1:
+Invalid interface
+Enter interface name used to connect to the
+management network from the above interface summary:   Use the 172.16.0.1 255.255.254.0 network? [yes]: yes
+Invalid interface
+Enter interface name used to connect to the
+management network from the above interface summary: 
+
+Press RETURN to get started!
 
 
+??????????????
 
 
