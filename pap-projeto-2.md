@@ -65,9 +65,12 @@ Clique em "Command Prompt" para abrir a linha de comando.
 ## Configurar o Endereço IP
 Definir o Endereço IP:
 Digite o seguinte comando e pressione Enter:
-
-
-
+ERRO.......
+PC-DESKTOP-IP CONFIG
+IP Address: 172.16.0.2
+Subnet Mask: 255.255.255.0
+Default Gateway: 172.16.0.1
+INALID IPADDRESS
 
 
 
