@@ -1,0 +1,15 @@
+# print configuração roteador
+<img width="386" alt="image" src="https://github.com/user-attachments/assets/c2f07c5d-082d-4373-94d2-9ec6076bee05" />
+Router#show ip interface brief
+Interface              IP-Address      OK? Method Status                Protocol 
+GigabitEthernet0/0     10.0.0.1        YES manual up                    up 
+GigabitEthernet0/1     172.16.0.1      YES manual up                    up 
+FastEthernet0/0/0      unassigned      YES unset  up                    down 
+FastEthernet0/0/1      unassigned      YES unset  up                    down 
+FastEthernet0/0/2      unassigned      YES unset  up                    down 
+FastEthernet0/0/3      unassigned      YES unset  up                    up 
+FastEthernet0/1/0      unassigned      YES unset  up                    down 
+FastEthernet0/1/1      unassigned      YES unset  up                    down 
+FastEthernet0/1/2      unassigned      YES unset  up                    down 
+FastEthernet0/1/3      unassigned      YES unset  up                    down 
+Vlan1                  unassigned      YES unset  administratively down down
