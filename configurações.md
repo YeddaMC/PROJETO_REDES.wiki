@@ -13,3 +13,5 @@ FastEthernet0/1/1      unassigned      YES unset  up                    down
 FastEthernet0/1/2      unassigned      YES unset  up                    down 
 FastEthernet0/1/3      unassigned      YES unset  up                    down 
 Vlan1                  unassigned      YES unset  administratively down down
+# print configuraçoes SERVIDOR DNS
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/183038ec-d6f0-4ab0-a00b-d87aab382482" />
