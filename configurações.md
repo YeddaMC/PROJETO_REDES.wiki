@@ -20,3 +20,5 @@ Vlan1                  unassigned      YES unset  administratively down down
 ###  ABA SERVICE 
 <img width="524" alt="image" src="https://github.com/user-attachments/assets/fbe52e7a-74b5-4446-abbe-e7fcb846356e" />
 <img width="514" alt="image" src="https://github.com/user-attachments/assets/e568c6b6-169b-4619-b55e-3f1dd484237a" />
+## print VERIFICAÇÃO DAS CONFIGURAÇOES de IP no PC
+<img width="510" alt="image" src="https://github.com/user-attachments/assets/87cb0b31-3e42-4328-9603-c75b7f6de932" />
