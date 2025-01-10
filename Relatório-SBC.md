@@ -1,11 +1,15 @@
 # Implementação de Rede no Campus Pinhais com Packet Tracer
 
-Autores
+**Autores**
+
 Katia (..........@estudantes.ifpr.edu.br)
+
 Mary (....@estudantesifpr.edu.br) 
+
 Yedda (........@estudantesifpr.edu.br) 
 
-Orientador
+**Orientador**
+
 Professor Guilherme Werneck de Oliveira
 
 ## Resumo
@@ -29,49 +33,81 @@ Interface GigabitEthernet0/0 (Rede Externa)
 **Conexão física**: Use um cabo crossover para conectar a interface GigabitEthernet0/0 do roteador ao PC externo.
 
 **Configuração da interface**: No CLI do roteador, digite os comandos:
+
 enable
+
 configure terminal
+
 interface gigabitethernet0/0
+
 ip address 10.0.0.1 255.0.0.0
+
 no shutdown
+
 exit
+
 Interface GigabitEthernet0/1 (Rede Interna)
+
 
 **Conexão física**: Use um cabo straight-through para conectar a interface GigabitEthernet0/1 ao switch da rede interna.
 
 **Configuração da interface e DHCP**: No CLI do roteador, configure:
 
+
 interface gigabitethernet0/1
+
 ip address 172.16.0.1 255.255.254.0
+
 no shutdown
+
 exit
 
+
 ip dhcp excluded-address 172.16.0.1 172.16.0.10
+
 ip dhcp pool REDE_INTERNA
+
 network 172.16.0.0 255.255.254.0
+
 default-router 172.16.0.1
+
 dns-server 172.16.0.10
+
 exit
+
 **PC Externo**
 **Conexão física**: Conecte o PC à interface GigabitEthernet0/0 do roteador usando o cabo crossover.
 
-**Configuração de IP**: Clique no PC > ABA Desktop > IP Configuration. Configure os valores:
+**Configuração de IP**: Clique no PC > ABA Desktop > IP Configuration. 
+Configure os valores:
+
 
 IP Address: 10.0.0.2
+
 Subnet Mask: 255.0.0.0
+
 Default Gateway: 10.0.0.1
+
 Servidor DHCP
 **Conexão física**: Conecte o servidor ao switch da rede interna usando um cabo straight-through.
 
-**Configuração do servidor**: Clique no servidor > Aba Services > DHCP. Configure:
+**Configuração do servidor**: Clique no servidor > Aba Services > DHCP. 
+Configure:
 
 Pool Name: REDE_INTERNA
+
 Default Gateway: 172.16.0.1
+
 Starting IP Address: 172.16.0.11
+
 Subnet Mask: 255.255.254.0
+
 DNS Server: 172.16.0.10
+
 Maximum Number of Users: 500
+
 Ative o serviço DHCP.
+
 
 **Servidor Web**
 **Conexão física**: Conecte o servidor ao switch da rede interna usando um cabo straight-through.
@@ -79,9 +115,13 @@ Ative o serviço DHCP.
 **Configuração de IP**: Clique no servidor > Aba Desktop > IP Configuration. Configure
 
 IP Address: 172.16.0.5
+
 Subnet Mask: 255.255.254.0
+
 Default Gateway: 172.16.0.1
+
 Ativar o serviço HTTP: Clique na aba Services > HTTP. Certifique-se de que o serviço HTTP está ativado. Na seção HTML, edite a página inicial:
+
 
 html
 <html>
@@ -89,24 +129,32 @@ html
     <title>IFPR Campus Pinhais</title>
   </head>
   <body>
-    <h1>Hello, World - IFPR Campus Pinhais!</h1>
+    <h1> Hello, World - IFPR Campus Pinhais! </h1>
   </body>
 </html>
+
 Salve a página.
 
 **Servidor DNS**
 **Conexão física**: Conecte o servidor ao switch da rede interna usando um cabo straight-through.
 
-**Configuraçao de IP**: Clique no servidor > Aba Desktop > IP Configuration. Configure:
+**Configuraçao de IP**: Clique no servidor > Aba Desktop > IP Configuration. 
+Configure:
 
 IP Address: 172.16.0.10
+
 Subnet Mask: 255.255.254.0
+
 Default Gateway: 172.16.0.1
+
 Configuração do DNS: Clique na aba Services > DNS. Ative o serviço DNS. Adicione uma entrada:
 
 Name: www.pinhais.ifpr.edu.br
+
 Address: 172.16.0.5
+
 Salve a configuração.
+
 
 **Computadores nas Salas**
 **Conexão física**: Conecte os PCs de cada sala ao switch da rede interna com cabos straight-through.
@@ -135,7 +183,9 @@ Verifique se o IP, máscara e gateway estão configurados corretamente.
 ### 4.5 Teste de DNS
 Abra o navegador em um dos PCs internos.
 
+
 Digite: www.pinhais.ifpr.edu.br.
+
 
 Verifique se a página configurada no servidor Web é exibida.
 
@@ -150,4 +200,22 @@ O projeto alcançou seus objetivos ao configurar uma rede funcional para o IFPR 
 [1] Sociedade Brasileira de Computação. Templates para Artigos e Capítulos de Livros. Disponível em: https://www.sbc.org.br/documentos-da-sbc/category/169-templates-para-artigos-e-capitulos-de-livros.
 
 ## Apêndices
-Apêndice A: 
+### Apêndice A: Requisitos do Projeto.
+Instituto Federal do Paraná - Câmpus Pinhais
+Gestão da Tecnologia da Informação
+Redes de Computadores
+2o Semestre de 2024
+
+| **Requisito**                           | **Descrição**                                                                                      |
+|-----------------------------------------|---------------------------------------------------------------------------------------------------|
+| Roteador - Interface 0 (externa)        | Rede 10.0.0.0/8 com um computador conectado com IP estático                                        |
+| Roteador - Interface 1 (interna)        | Rede 172.16.0.0/23                                                                                |
+| Distribuição de IPs na rede interna     | Deve ser dinâmica por um servidor DHCP                                                            |
+| Servidor Web                            | Página de teste do IFPR câmpus Pinhais (apenas um "hello world")                                   |
+| Servidor DNS                            | Resolver o nome www.pinhais.ifpr.edu.br para o servidor Web                                        |
+| Computadores por sala                   | Dois computadores por sala                                                                        |
+| Demais dispositivos necessários         | Adicionar outros dispositivos conforme necessário para a elaboração do projeto                     |
+| Relatório detalhado                     | Descrever detalhadamente a solução proposta e desenvolvida no formato de artigo da SBC             |
+| Critérios de avaliação                  | Implementação do projeto e qualidade do relatório elaborado                                        |
+| Entrega final e avaliação               | Na aula do dia 10 de janeiro de 2025, com debate grupo a grupo sobre o que foi realizado          |
+| Qualidade das entregas                  | Itens desenvolvidos devem atender aos critérios de qualidade para serem considerados como entregues|
