@@ -2,11 +2,11 @@
 
 **Autores**
 
-Katia (..........@estudantes.ifpr.edu.br)
+Katia Dhaem(..........@estudantes.ifpr.edu.br)
 
-Mary (....@estudantesifpr.edu.br) 
+Mary Ana Carvalhais Carneiro(....@estudantesifpr.edu.br) 
 
-Yedda (........@estudantesifpr.edu.br) 
+Yedda Maria Carvalhais(........@estudantesifpr.edu.br) 
 
 **Orientador**
 
